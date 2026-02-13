@@ -1,0 +1,16 @@
+// Get all project custom fields to find Task owners field_id
+portalId = "sdlkfjlskdflity";
+
+url = "https://projectsapi.zoho.com/restapi/portal/" + portalId + "/projects/customfields/";
+
+response = invokeurl
+[
+    url: url
+    type: GET
+    connection: "zohoprojects"
+];
+
+info "=== ALL PROJECT CUSTOM FIELDS ===";
+info response;
+
+return response;
